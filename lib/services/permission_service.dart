@@ -46,7 +46,7 @@ class PermissionService {
   }
 
   /// Open app settings to manually grant permissions
-  Future<void> openAppSettings() async {
+  Future<void> openSettings() async {
     await openAppSettings();
   }
 }

@@ -187,7 +187,7 @@ class _ShareScreenState extends State<ShareScreen> {
           TextButton(
             onPressed: () {
               Navigator.pop(context);
-              context.read<PermissionService>().openAppSettings();
+              context.read<PermissionService>().openSettings();
             },
             child: const Text('Open Settings'),
           ),

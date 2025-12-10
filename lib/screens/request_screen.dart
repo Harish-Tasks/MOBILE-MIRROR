@@ -94,7 +94,7 @@ class _RequestScreenState extends State<RequestScreen> {
                 padding: const EdgeInsets.all(12.0),
                 child: Column(
                   crossAxisAlignment: CrossAxisAlignment.start,
-                  children: const [
+                  children: [
                     Text(
                       'Privacy & Security',
                       style: TextStyle(fontWeight: FontWeight.bold),

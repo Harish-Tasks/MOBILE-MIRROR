@@ -154,7 +154,7 @@ class _HomeScreenState extends State<HomeScreen> {
     return Consumer<ConnectionProvider>(
       builder: (context, provider, child) {
         if (provider.connections.isEmpty) {
-          return const Center(
+          return Center(
             child: Column(
               mainAxisAlignment: MainAxisAlignment.center,
               children: [
